@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRESUPUESTOS</title>
+    <link rel="stylesheet" href="../css/presupuestos.css">
+</head>
+
+<!--ESTRUCTURA DE BUSCADOR PRESENTE EN TODAS LAS PÁGINAS-->
+
+<body>
+
+    <div class="container">
+
+<header class="cabezera" id="cabezera">ART TOYS</header>
+
+<nav class="buscador">
+    <hr>
+    <ul class="estructura">
+        
+       <li><a href="../index.html">INICIO</a></li>
+       <li><a href="./galeria.html">GALERIA</a></li>
+       <li><a href="./presupuestos.html">PRESUPUESTOS</a></li>
+       <li><a href="./contacto.html">CONTACTO</a></li>
+
+    </ul>
+    <hr>
+</nav>
+
+<!--ESTRUCTURA DE FICHA DE PRESUPUESTOS-->
+
+<main class="container">
+<section class="presupuestos">
+
+      <h2>Solicitar presupuesto</h2>
+
+<form id="formulario">
+
+          <h3>Datos de contacto</h3>
+
+          <div class="fila">
+
+ <!--DATOS NECESARIOS DE LA PERSONA-->
+
+          NOMBRE:<input type="text" id="nombre" placeholder="Nombre">
+          APELLIDOS:<input type="text" id="apellidos" placeholder="Apellidos">
+          TEL:<input type="text" id="telefono" placeholder="Telefono">
+          EMAIL:<input type="text" id="email" placeholder="Email"> 
+         
+          </div>
+
+          <div class="extras">
+
+          </div>
+
+     <div class="presupuesto">
+
+          <h3>Presupuesto</h3>
+
+<!--ESTRUCTURA DE EXTRAS AGREGABLES PARA EL PRODUCTO-->
+
+           <label>
+          <input type="checkbox" id="pintura">Pintura personalizada (+20$)
+            </label>
+
+            <label>
+          <input type="checkbox" id="envio">Envio con caja premium (+10$)
+            </label>
+
+          <label>Producto:</label>
+
+<!--ESTRUCTURA DE LOS 3 TIPOS DE PIEZAS DISPONIBLES CON SUS RESPECTIVOS PRECIOS-->
+
+          <select id="producto">
+           <option value="100">Pieza clasica</option>
+           <option value="150">Pieza limitada</option>
+           <option value="250">Colaboracion especial</option>
+          </select>
+
+           <label>Plazo (dias):</label>
+          <input type="number" id="plazo" placeholder="Ej: 10">
+
+          <h3>Total: <span id="total">0</span>$</h3>
+
+           <button type="submit" id="enviar">Enviar</button>
+
+    </div>
+
+     <label>
+          Acepto condiciones: <input type="checkbox" id="condiciones">
+          </label>
+
+</form>
+
+</section>
+</main>
+
+<footer>
+
+
+            
+
+    <p class="derechos">&copy; Todos los derechos reservados</p>
+    
+ </footer>
+
+   
+</div>
+
+<script src="../js/presupuestos.js"></script>
+
+</body>
+
+</html>

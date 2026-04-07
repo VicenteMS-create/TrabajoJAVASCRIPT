@@ -1,0 +1,108 @@
+
+body{
+    background-color: whitesmoke;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.cabezera{
+    font-size: 60px;
+    text-align: center;
+    font-style: italic;
+    color: black;
+    margin-bottom: 30px;
+}
+.buscador{
+    position: sticky;
+    top: 0;
+    text-align: center;
+    margin-bottom: 30px;
+    z-index: 1000;
+    padding: 10px 0;
+}
+.estructura{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    letter-spacing: 6px;
+    font-size: smaller;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+}
+#imagenprincipal{
+    display: block;
+    margin: 30px auto;
+    max-width: 100%;
+    width: 800px;
+}
+footer{
+    text-align: center;
+    padding-top: 60px;
+}
+.info h2{
+    font-size: x-large;
+}
+.productos h2{
+    font-size: xx-large;
+}
+.noticias h2{
+    font-size: xx-large;
+    padding-top: 100px;
+}
+.hero img{
+    display: block;
+    margin: 40% auto;
+    width: 400px;
+}
+.info p{
+    font-size: larger;
+    display: block;
+    padding: 20px;
+    border: 1px solid #ccc;
+    margin: 10px 0;
+    width: fit-content;
+}
+section{
+    margin-bottom: 60px;
+    text-align: center;
+}
+.grid{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.card{
+    width: 150px;
+    height: 150px;
+    background-color: lightgrey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    padding-top: 100px;
+}
+.card img:hover{
+    transform: scale(1.05);
+    transition: 0.3s;;
+}
+.noticias div{
+     margin-bottom: 20px;
+}
+.noticias h2{
+    margin-bottom: 5px;
+}
